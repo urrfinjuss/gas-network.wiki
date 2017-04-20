@@ -1,9 +1,12 @@
 # Windows Installation:
-* Install Cygwin with minimal set of components:
 
- wget, gcc, make, ?
+##Install Cygwin with minimal set of components:
 
-* Start Cygwin Terminal and compile [FFTW](http://www.fftw.org/download.html) library (version 3+):
+ * wget
+ * gcc
+ * make
+
+## Start Cygwin Terminal and compile [FFTW](http://www.fftw.org/download.html) library (version 3+):
 
 wget ftp://ftp.fftw.org/pub/fftw/fftw-3.3.6-pl2.tar.gz
 
