@@ -1,6 +1,6 @@
 # Welcome to the gas-network wiki!
 
-* Installation Instructions Linux:
+## * Installation Instructions Linux:
 Requirements:
 1. FFTW 3+
 
@@ -8,7 +8,7 @@ Requirements:
 
 3. Python 2.7+ (for Optional Visualization)
 
-B. Compiles and runs on Windows.
+## * Installation Instructions Windows
 
 1. Download and install Cygwin64:
 
