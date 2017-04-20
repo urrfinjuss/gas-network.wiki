@@ -2,14 +2,31 @@ Welcome to the gas-network wiki!
 A. The program compiles and runs under Linux. 
 Additional Requirements:
 1. FFTW 3+
+
 2. GNU Scientific Library
+
 3. Python 2.7+ (for Optional Visualization)
 
-B. Attempt to compile under Windows with Cygwin:
+B. Compiles and runs on Windows.
 
-1. Download and install Cygwin
+1. Download and install Cygwin64:
 
-2. Cold not link with fftw3 installed with Cygwin...
+Mandatory components: 
+wget, gcc, make, ?
+
+2. Download and compile FFTW 3:
+
+wget ftp://ftp.fftw.org/pub/fftw/fftw-3.3.6-pl2.tar.gz
+
+tar -xzf ./fftw-3.3.6-pl2.tar.gz
+
+cd fftw-3.3.6-pl2
+
+./configure --prefix=/home/<UserName>/usr/
+
+make
+
+make install
 
 
 C. The program does not compile under Windows with MinGW. 
