@@ -5,10 +5,12 @@ Additional Requirements:
 2. GNU Scientific Library
 3. Python 2.7+ (for Optional Visualization)
 
-B. The program does not currently compile under Windows. 
+B. The program compiles under Windows. 
 Requires:
 1. MinGW + MSYS
-2. FFTW3+ for Windows
+2. FFTW3+ for Windows (using precompiled libraries available at FFTW.org).
+   Note:
+   dlltool.exe --def libfftw3-3.def --dllname libfftw3-3.dll --output-lib fftw3.a
 3. Compile GNU GSL by downloading GSL and executing:
    configure --build=x86_64-linux-gnu --host=mingw32 --prefix=/mingw
    make
