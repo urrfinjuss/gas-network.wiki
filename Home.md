@@ -3,6 +3,6 @@
 This is a description of an open-source tool-set intended to perform numerical simulations of a 
 network gas transmission pipelines. 
 
-# Installation Instructions
+## Installation Instructions
 * [Linux Installation](https://github.com/urrfinjuss/gas-network/wiki/Linux-Installation)
 * [Windows Installation](https://github.com/urrfinjuss/gas-network/wiki/Windows-Installation)
