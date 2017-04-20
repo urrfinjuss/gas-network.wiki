@@ -9,3 +9,30 @@ network gas transmission pipelines.
 
 ## Tool-set Installation:
 * Clone git repository to work location
+
+## (Optional) Setting-up the Visualization:
+* Python 
+
+## Mathematical Model
+1. Microscopic Model
+* Formulation
+* Boundary and Initial Conditions 
+* Details of Numerical Algorithm
+
+2. Adiabatic Model
+* Formulation
+* Boundary and Initial Conditions
+* Details of Numerical Algorithm
+
+3. Deterministic and Noisy Simulations
+* Noise Generation
+
+## Input Overview 
+1. Network structure input
+2. Initial Conditions
+3. Types of Boundary Conditions
+4. Compressors and Gas Withdrawal Nodes.
+
+## Output Format
+1. Temporal data file
+2. Spatial data file
