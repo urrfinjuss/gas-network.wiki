@@ -8,3 +8,4 @@ network gas transmission pipelines.
 * [Windows Installation](https://github.com/urrfinjuss/gas-network/wiki/Windows-Installation)
 
 ## Tool-set Installation:
+* Clone git repository to work location
