@@ -1,5 +1,9 @@
 # Welcome to the gas-network wiki!
 
+This is a description of an open-source tool-set intended to perform numerical simulations of a 
+network gas transmission pipelines. 
+
+
 ## * Installation Instructions Linux:
 Requirements:
 1. FFTW 3+
