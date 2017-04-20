@@ -6,7 +6,7 @@
  * gcc
  * make
 
-2. Start Cygwin terminal and install:
+2. Start Cygwin terminal and follow the steps:
 
 A. Download and compile [FFTW](http://www.fftw.org/download.html) library (version 3+)
 
