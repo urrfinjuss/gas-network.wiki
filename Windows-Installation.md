@@ -5,6 +5,7 @@
  * wget
  * gcc
  * make
+ * git
 
 2. Start Cygwin terminal and follow the steps:
 
