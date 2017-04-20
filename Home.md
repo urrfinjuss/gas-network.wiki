@@ -1,10 +1,10 @@
-Welcome to the gas-network wiki!
+# Welcome to the gas-network wiki!
 
-* Installation Linux:
+* Installation Instructions Linux:
 Requirements:
 1. FFTW 3+
 
-2. GNU Scientific Library
+2. GNU Scientific Library (GSL)
 
 3. Python 2.7+ (for Optional Visualization)
 
