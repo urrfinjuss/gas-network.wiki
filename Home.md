@@ -11,7 +11,7 @@ Requires:
 2. FFTW3+ for Windows (using precompiled libraries available at FFTW.org).
    Note:
    dlltool.exe --def libfftw3-3.def --dllname libfftw3-3.dll --output-lib libfftw3.a
-3. Compile GNU GSL by downloading GSL and executing:
+3. Compile GNU GSL by downloading GSL and executing in MSYS (bash):
    configure --build=x86_64-linux-gnu --host=mingw32 --prefix=/mingw
    make
    make install
