@@ -5,9 +5,16 @@ Additional Requirements:
 2. GNU Scientific Library
 3. Python 2.7+ (for Optional Visualization)
 
-B. The program compiles under Windows. 
+B. Attempt to compile under Windows with Cygwin:
+
+1. Download and install Cygwin
+
+2. Cold not link with fftw3 installed with Cygwin...
+
+
+C. The program does not compile under Windows with MinGW. 
 Requires:
-1. MinGW + MSYS
+1. MinGW + MSYS ()
 
 2. FFTW3+ for Windows (using precompiled libraries available at FFTW.org).
    Note:
