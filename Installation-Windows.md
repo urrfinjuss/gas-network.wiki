@@ -3,7 +3,7 @@
 
  wget, gcc, make, ?
 
-* Compile and install [FFTW](http://www.fftw.org/download.html) library (version 3+):
+* Start Cygwin Terminal and compile [FFTW](http://www.fftw.org/download.html) library (version 3+):
 
 wget ftp://ftp.fftw.org/pub/fftw/fftw-3.3.6-pl2.tar.gz
 
@@ -20,3 +20,5 @@ make install
 
 
 * Compile and install [GNU Scientific Library](https://www.gnu.org/software/gsl/)
+
+
