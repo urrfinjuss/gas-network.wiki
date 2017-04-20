@@ -4,7 +4,7 @@ This is a description of an open-source tool-set intended to perform numerical s
 network gas transmission pipelines. 
 
 
-## * Installation Instructions Linux:
+## Installation Instructions Linux:
 Requirements:
 1. FFTW 3+
 
@@ -12,7 +12,7 @@ Requirements:
 
 3. Python 2.7+ (for Optional Visualization)
 
-## * Installation Instructions Windows
+## Installation Instructions Windows
 
 1. Download and install Cygwin64:
 
