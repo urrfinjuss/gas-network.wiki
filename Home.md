@@ -52,7 +52,7 @@ gas pipes.
 
 2. Spatial data file:
 
-The directories named pipe__NUMBER_ will be created in the directory where the code is run.
+The directories named pipe_ _NUMBER_ will be created in the directory where the code is run.
 The files contain the gas pressure (MPa) and gas flux (kg/m^2/s) sampled on a uniformly
 spaced grid for the pipe _NUMBER_. The time of the sampling is written in the header of each 
 of the files.
