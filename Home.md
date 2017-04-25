@@ -9,8 +9,11 @@ network gas transmission pipelines.
 
 ## Tool-set Installation:
 * Clone git repository to work location and compile:
+
 git clone https://github.com/urrfinjuss/gas-network.git
+
 cd gas-network
+
 make simulate
 
 ## (Optional) Setting-up the Visualization:
