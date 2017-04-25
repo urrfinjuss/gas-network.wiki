@@ -47,7 +47,7 @@ cd demo
 1. Temporal data file:
 
 The files named temporal_pressure.txt and temporal_flux.txt are generated in the course of the 
-simulation. They mark the pressure P(x_j,t) and gas flux \phi(x_j,t) at several points along the 
+simulation. They mark the pressure $P(x_j,t)$ and gas flux $\phi(x_j,t)$ at several points along the 
 gas pipes.
 
 2. Spatial data file:
