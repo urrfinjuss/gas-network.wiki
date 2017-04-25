@@ -16,6 +16,10 @@ cd gas-network
 
 make simulate
 
+## Running demonstration network:
+cd demo
+./simulate.x sample.cfg
+
 ## (Optional) Setting-up the Visualization:
 * Python 
 
@@ -40,5 +44,15 @@ make simulate
 4. Compressors and Gas Withdrawal Nodes.
 
 ## Output Format
-1. Temporal data file
-2. Spatial data file
+1. Temporal data file:
+
+The files named temporal_pressure.txt and temporal_flux.txt are generated in the course of the 
+simulation. They mark the pressure P(x_j,t) and gas flux \phi(x_j,t) at several points along the 
+gas pipes.
+
+2. Spatial data file:
+
+The directories named pipe__NUMBER_ will be created in the directory where the code is run.
+The files contain the gas pressure (MPa) and gas flux (kg/m^2/s) sampled on a uniformly
+spaced grid for the pipe _NUMBER_. The time of the sampling is written in the header of each 
+of the files.
