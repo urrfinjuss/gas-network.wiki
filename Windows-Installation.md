@@ -6,6 +6,8 @@
  * gcc
  * make
  * git
+ * freetype-devel (for GUI)
+ * png (for GUI)
 
 2. Start Cygwin terminal and follow the steps:
 
