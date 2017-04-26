@@ -17,8 +17,15 @@ cd gas-network
 make simulate
 
 ## Running demonstration network:
+
 cd ./demo/simulation_1
+
 ./simulate.x python.cfg
+
+## To Use GUI (only Linux version works now):
+cd ./demo/simulation_1/gas.py
+
+when the GUI pops-up, load the network by clicking File->Load and choose the demo_1.txt
 
 ## Mathematical Model
 1. Microscopic Model
