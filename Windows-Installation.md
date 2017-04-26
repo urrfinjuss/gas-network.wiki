@@ -29,3 +29,9 @@ B. Download and compile [GNU Scientific Library](https://www.gnu.org/software/gs
 * make install
 
 
+## (Optional) Setting-up the Visualization:
+* To use GUI interface it is necessary to set-up Python:
+
+Install Python by running Cygwin setup and adding python to installation (search for python and tick python-2.7). Add [Pip](https://bootstrap.pypa.io/get-pip.py) so you can easily add packages to Python.
+
+
