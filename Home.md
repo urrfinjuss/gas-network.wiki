@@ -17,8 +17,8 @@ cd gas-network
 make simulate
 
 ## Running demonstration network:
-cd demo
-./simulate.x sample.cfg
+cd ./demo/simulation_1
+./simulate.x python.cfg
 
 ## Mathematical Model
 1. Microscopic Model
