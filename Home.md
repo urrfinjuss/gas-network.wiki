@@ -22,7 +22,7 @@ cd ./demo/simulation_1
 
 ./simulate.x python.cfg
 
-## To Use GUI (only Linux version works now):
+## To Use GUI (only Linux GUI works now):
 cd ./demo/simulation_1/gas.py
 
 when the GUI pops-up, load the network by clicking File->Load and choose the demo_1.txt
