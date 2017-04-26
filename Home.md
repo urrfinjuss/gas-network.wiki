@@ -20,9 +20,6 @@ make simulate
 cd demo
 ./simulate.x sample.cfg
 
-## (Optional) Setting-up the Visualization:
-* Python 
-
 ## Mathematical Model
 1. Microscopic Model
 * Formulation
