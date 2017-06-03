@@ -16,6 +16,8 @@ cd gas-network
 
 make simulate
 
+Note: Modify Makefile as needed to set proper paths for libraries and headers
+
 ## Running demonstration network:
 
 cd ./demo/simulation_1
@@ -24,6 +26,10 @@ cd ./demo/simulation_1
 
 ## To Use GUI (only Linux GUI works now):
 cd ./demo/simulation_1/gas.py
+
+# Required Python packages:
+
+Tkinter,
 
 when the GUI pops-up, load the network by clicking File->Load and choose the demo_1.txt
 
