@@ -10,19 +10,19 @@ network gas transmission pipelines.
 ## Tool-set Installation:
 * Clone git repository to work location and compile:
 
-git clone https://github.com/urrfinjuss/gas-network.git
+`git clone https://github.com/urrfinjuss/gas-network.git`
 
-cd gas-network
+`cd gas-network`
 
-make simulate
+`make simulate`
 
 Note: Modify Makefile as needed to set proper paths for libraries and headers
 
 ## Running demonstration network:
 
-cd ./demo/simulation_1
+`cd ./demo/simulation_1`
 
-./simulate.x python.cfg
+`./simulate.x python.cfg`
 
 ## To Use GUI (only Linux GUI works now):
 It is convenient to have pip (Python package manager) to add packages to Python. 
@@ -35,13 +35,12 @@ Gentoo:
 
 `emerge --ask dev-python/pip`
 
-After pip is installed
+After pip is installed, make sure that the following packages are present:
+Tkinter
 
-cd ./demo/simulation_1/gas.py
+To start GUI go to your `~/gas-network/demo/simulation_1` directory and type:
 
-
-p
-Tkinter,
+`./gas.py`
 
 when the GUI pops-up, load the network by clicking File->Load and choose the demo_1.txt
 
