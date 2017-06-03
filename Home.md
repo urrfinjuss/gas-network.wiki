@@ -37,9 +37,8 @@ Gentoo:
 
 After pip is installed, make sure that the following packages are present:
 
-+tkinter `pip install --user tkinter`
-
-+matplotlib `pip install --user matplotlib'
+    tkinter `pip install --user tkinter`
+    matplotlib `pip install --user matplotlib'
 
 To start GUI go to your `~/gas-network/demo/simulation_1` directory and type:
 
