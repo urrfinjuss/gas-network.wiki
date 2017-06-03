@@ -33,11 +33,12 @@ Gentoo:
 `emerge --ask dev-python/pip`
 
 After pip is installed, make sure that the following packages are present:
-tkinter, matplotlib
+tkinter, matplotlib, scipy, networkx
 
     pip install --user tkinter
     pip install --user matplotlib
     pip install --user scipy
+    pip install --user networkx
 
 To start GUI go to your `~/gas-network/demo/simulation_1` directory and type:
 
