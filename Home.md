@@ -27,7 +27,7 @@ cd ./demo/simulation_1
 ## To Use GUI (only Linux GUI works now):
 cd ./demo/simulation_1/gas.py
 
-# Required Python packages:
+## Required Python packages:
 
 Tkinter,
 
