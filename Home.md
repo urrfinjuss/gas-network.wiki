@@ -27,8 +27,13 @@ cd ./demo/simulation_1
 ## To Use GUI (only Linux GUI works now):
 It is convenient to have pip (Python package manager) to add packages to Python. 
 
-Ubuntu: apt-get install python-pip
-Gentoo: emerge --ask dev-python/pip
+Ubuntu: 
+
+`apt-get install python-pip`
+
+Gentoo: 
+
+`emerge --ask dev-python/pip`
 
 After pip is installed
 
