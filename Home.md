@@ -18,14 +18,14 @@ network gas transmission pipelines.
 
 Note: Modify Makefile as needed to set proper paths for libraries and headers
 
-## Running demonstration network:
+## Running demonstration network directly from terminal:
 
 `cd ./demo/simulation_1`
 
 `./simulate.x python.cfg`
 
-## To Use GUI (only Linux GUI works now):
-It is convenient to have pip (Python package manager) to add packages to Python. 
+## To Use GUI to run and view simulation (only Linux GUI works now) it is necessary to have Python 3.3+
+It is convenient to have pip (Python package manager) to add packages to Python.  
 
 Ubuntu: 
 
@@ -36,13 +36,14 @@ Gentoo:
 `emerge --ask dev-python/pip`
 
 After pip is installed, make sure that the following packages are present:
-Tkinter
+
+tkinter
 
 To start GUI go to your `~/gas-network/demo/simulation_1` directory and type:
 
 `./gas.py`
 
-when the GUI pops-up, load the network by clicking File->Load and choose the demo_1.txt
+when the GUI pops-up, load the network by clicking `File->Load` and choose the `demo_1.txt`
 
 ## Mathematical Model
 1. Microscopic Model
