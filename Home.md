@@ -11,7 +11,6 @@ network gas transmission pipelines.
 * Clone git repository to work location and compile:
 
 `git clone https://github.com/urrfinjuss/gas-network.git`
-
 `cd gas-network`
 
 `make simulate`
