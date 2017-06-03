@@ -25,10 +25,17 @@ cd ./demo/simulation_1
 ./simulate.x python.cfg
 
 ## To Use GUI (only Linux GUI works now):
+It is convenient to have pip (Python package manager) to add packages to Python. 
+
+Ubuntu: apt-get install python-pip
+Gentoo: emerge --ask dev-python/pip
+
+After pip is installed
+
 cd ./demo/simulation_1/gas.py
 
-## Required Python packages:
 
+p
 Tkinter,
 
 when the GUI pops-up, load the network by clicking File->Load and choose the demo_1.txt
