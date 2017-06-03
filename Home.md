@@ -37,7 +37,7 @@ Gentoo:
 
 After pip is installed, make sure that the following packages are present:
 
-tkinter
+tkinter `pip install --user tkinter`
 
 To start GUI go to your `~/gas-network/demo/simulation_1` directory and type:
 
