@@ -24,8 +24,8 @@ elements have been specified, their properties need to be established. The lines
 of the demo example list the node properties: 
 
     0    0.0  -0.6550	1
-    1	0.0  -0.0421	0
-    2	0.5   0.6400	0
+    1    0.0  -0.0421	0
+    2    0.5   0.6400	0
     3   -0.5   0.9600	0
 
 The column #1 is the node number, the columns #2 and #3 give the node (x,y) coordinates in the 
