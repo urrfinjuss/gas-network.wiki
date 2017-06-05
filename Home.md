@@ -61,7 +61,7 @@ when the GUI pops-up, load the network by clicking `File->Load` and choose the `
 * Noise Generation
 
 ## Input Overview 
-1. [Network structure input](https://github.com/urrfinjuss/gas-network/wiki/network-configuration)
+1. [Network Configuration](https://github.com/urrfinjuss/gas-network/wiki/network-configuration)
 2. Initial Conditions
 3. Types of Boundary Conditions
 4. Compressors and Gas Withdrawal Nodes.
