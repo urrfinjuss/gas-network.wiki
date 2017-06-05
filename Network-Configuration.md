@@ -22,6 +22,7 @@ elements have been specified, their properties need to be established. The lines
 describe the node properties: 
 
   node #  x-loc  y-loc        Type 
+
     0      0.0  -0.6550	        1
     1	   0.0  -0.0421	        0
     2	   0.5   0.6400	        0
