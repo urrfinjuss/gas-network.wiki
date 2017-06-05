@@ -34,7 +34,7 @@ of the node w.r.t to the type of boundary conditions (BCs) that are enforced and
 * 0 - specified demand (flux)
 * 1 - specified pressure
 
-The next rows list the pipes of the network:
+The following four rows #6 to #9 to list the pipes of the network:
 
     0	     0	      1	   0.9144	50
     1	     1	      2	   0.9144	80
@@ -44,7 +44,7 @@ The next rows list the pipes of the network:
 The column #1 is the pipe number, the columns #2 and #3 list the origin node and the destination 
 node respectively, and columns #4 and #5 give the pipe diameter (m) and the pipe length (km).
 
-The last section of the configuration file lists the details of compressor units:
+The last section of the configuration (rows #10 - #11) file lists the details of compressor units:
 
     0  0  0
     1  1  1
