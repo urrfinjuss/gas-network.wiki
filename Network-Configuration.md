@@ -12,3 +12,7 @@ compressors, here is the demo example:
     3	     2 	      3	   0.6350	80
     0	     0	      0
     1	     1	      1
+
+The first line gives the total number of nodes, pipes and compressors in the network:
+    4        4        2
+
