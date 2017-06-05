@@ -3,7 +3,7 @@
 The configuration of the gas network is given in a file, that lists the network nodes, pipes and 
 compressors, here is the demo example:
 
-    4        4	      2
+    4        4        2
     0      0.0  -0.6550	        1
     1      0.0  -0.0421	        0
     2      0.5   0.6400	        0
