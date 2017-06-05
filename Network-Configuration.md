@@ -33,3 +33,21 @@ GUI tool (they are optional, and have no effect on simulation), the final column
 of the node w.r.t to the type of boundary conditions (BCs) that are enforced and can be: 
 * 0 - specified demand (flux)
 * 1 - specified pressure
+
+The next rows list the pipes of the network:
+
+    0	     0	      1	   0.9144	50
+    1	     1	      2	   0.9144	80
+    2	     1	      3	   0.9144	80
+    3	     2 	      3	   0.6350	80
+
+The column #1 is the pipe number, the columns #2 and #3 list the origin node and the destination 
+node respectively, and columns #4 and #5 give the pipe diameter (m) and the pipe length (km).
+
+The last section of the configuration file lists the details of compressor units:
+
+    0  0  0
+    1  1  1
+
+The first column is the number of compressor, the column #2 gives the node number at which the compressor 
+is located, and the column #3 gives the number of gas pipe towards which the pressure is amplified.
