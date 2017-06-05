@@ -14,5 +14,16 @@ compressors, here is the demo example:
     1	     1	      1
 
 The first line gives the total number of nodes, pipes and compressors in the network:
+
     4        4        2
+
+The demo example contains 4 nodes, 4 pipes and 2 compressors. Now that the numbers of 
+elements have been specified, their properties need to be established. The lines 2 through 5
+describe the node properties: 
+
+  node #  x-loc  y-loc        Type 
+    0      0.0  -0.6550	        1
+    1	   0.0  -0.0421	        0
+    2	   0.5   0.6400	        0
+    3	  -0.5   0.9600	        0
 
